@@ -61,12 +61,17 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "zhaonan",
+                    "text": "Tsangbaby",
                     "title": "作者 3"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "0.7.4",
+                    "text": "zhaonan",
+                    "title": "作者 4"
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "text": "0.7.5",
                     "title": "最新版本"
                 },
                 {
@@ -76,7 +81,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 11 月 29 日",
+                    "text": "2026 年 12 月 14 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -89,6 +94,17 @@
             "class": "DepictionStackView",
             "tabname": "更新日志",
             "views": [
+                {
+                    "class": "DepictionSubheaderView",
+                    "title": "0.7.5",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.换了个 Tsangbaby 给的新图标</br> 2.增加了“不重载”并作为默认选项</br> </br> 对较新机型来说，能在服务启动前完成挂载，所以没必要重载，老机型可按需自己设置回重载用户空间或者桌面",
+                    "useRawFormat": true
+                },
                 {
                     "class": "DepictionSubheaderView",
                     "title": "0.7.4",
