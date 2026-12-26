@@ -102,7 +102,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "1.将打开选项从左滑移动到右滑</br> 2.右滑菜单新增“挂载”和“卸载”按钮</br> 3.增加日志显示",
+                    "markdown": "1.将打开选项从左滑移动到右滑</br> 2.右滑菜单新增“挂载”和“卸载”按钮</br> 3.增加日志显示</br> 4.默认打开方式修改为 Fila",
                     "useRawFormat": true
                 },
                 {
