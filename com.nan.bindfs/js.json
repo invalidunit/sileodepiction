@@ -81,7 +81,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 12 月 14 日",
+                    "text": "2026 年 12 月 26 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -94,6 +94,17 @@
             "class": "DepictionStackView",
             "tabname": "更新日志",
             "views": [
+                {
+                    "class": "DepictionSubheaderView",
+                    "title": "0.7.6",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.将打开选项从左滑移动到右滑</br> 2.增加了“挂载”和“卸载”按钮（位于左滑菜单内）</br> 3.增加日志显示",
+                    "useRawFormat": true
+                },
                 {
                     "class": "DepictionSubheaderView",
                     "title": "0.7.5",
