@@ -96,6 +96,17 @@
             "views": [
                 {
                     "class": "DepictionSubheaderView",
+                    "title": "0.7.7",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "允许右滑到尽头",
+                    "useRawFormat": true
+                },
+                {
+                    "class": "DepictionSubheaderView",
                     "title": "0.7.6",
                     "useBoldText": true,
                     "useBottomMargin": false
