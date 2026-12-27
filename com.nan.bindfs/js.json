@@ -71,7 +71,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "0.8.0",
+                    "text": "0.8.1",
                     "title": "最新版本"
                 },
                 {
@@ -81,7 +81,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 12 月 27 日",
+                    "text": "2026 年 12 月 28 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -96,7 +96,18 @@
             "views": [
                 {
                     "class": "DepictionSubheaderView",
-                    "title": "0.7.8",
+                    "title": "0.8.1",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.修复暗色模式下如果文件夹是软链接，左下角软链接箭头看不见的问题</br> 2.修复立即挂载日志中输出乱序的问题",
+                    "useRawFormat": true
+                },
+                {
+                    "class": "DepictionSubheaderView",
+                    "title": "0.8.0",
                     "useBoldText": true,
                     "useBottomMargin": false
                 },
